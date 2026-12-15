@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/icon.png" width="88" alt="ps5-rpc"></p>
 
 <h1 align="center">ps5-rpc</h1>
-<h2 align="center">Hit me on Discord at <b>sdoux_</b>, since I updated my PS5. for GTA, I can't really maintain this for some time</h2>
+<h5 align="center">Hit me on Discord at <b>sdoux_</b>, since I updated my PS5 for GTA, I can't really maintain this for some time</h5>
 
 <p align="center">Show what you're playing on your jailbroken PS5 as Discord Rich Presence.</p>
 
