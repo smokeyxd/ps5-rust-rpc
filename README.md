@@ -127,8 +127,11 @@ port 8000"* when it's running.
   read or change anything else on the console.
 - It answers ps5-rpc's network search, so the PC app finds the PS5 by itself.
 - If etaHEN's RPC server is already running, it says so and exits.
-- Tested on firmware 6.02. It only uses two long-standing system functions, so it
-  should work wherever payloads load, but other firmwares are untested.
+- Tested on firmware 6.02; on 14.23 it starts and the PC app connects. It only uses two
+  long-standing system functions, so it should work wherever payloads load, but other
+  firmwares are untested.
+- Building it yourself for 14.23 needs a PS5 payload SDK newer than v0.50 (commit
+  `6dfb63e` or later). With an older SDK the payload exits without any notification.
 
 The source is in [`payload/`](payload) and is GPL-3.0, like the
 [PS5 payload SDK](https://github.com/ps5-payload-dev/sdk) it's built with. The PC
