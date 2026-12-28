@@ -161,6 +161,13 @@ URL, HTTP uses TLS with a size cap, and image/button URLs are checked before the
 reach Discord. It only makes outbound connections and never opens a listening
 port. No `unsafe`.
 
+## Notice
+
+Claude is listed as a contributor because it was used in
+[this PR](https://github.com/smokeyxd/ps5-rust-rpc/pull/1). It's a small change to
+how the PS5 payload gets built: it uses a newer SDK, so it starts on firmware 14.23.
+No app or payload code was touched.
+
 ## Credits
 
 Inspired by `jeroendev-one/ps5-rpc-client`. Talks to `ps5debug-NG` and etaHEN.
