@@ -86,9 +86,9 @@ jobs:
   payload:
     runs-on: ubuntu-24.04
     env:
-      # v0.50 (the newest SDK release) stops at firmware 14.22; this commit also knows 14.23.
+      # v0.50 (the newest SDK release) stops at firmware 14.22; this commit goes up to 14.42.
       # Payloads built with an SDK that doesn't know the firmware exit before main().
-      SDK_COMMIT: c733146e790f7f14aad2cc16e600fdce2ddedd90
+      SDK_COMMIT: dfcd88c5b30c6afd60a8ee771e46fef23e6a6aa0
     steps:
       - uses: actions/checkout@v4
       - name: Build the PS5 payload SDK
